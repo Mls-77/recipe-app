@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recipe App</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Recipe finder</h1>
+  <form id="form">
+    <input id="q" type="text" placeholder="Search a dish, e.g. pasta, chicken, soup" aria-label="Dish name">
+    <button type="submit">Search</button>
+    <button type="button" class="alt" id="random">Surprise me</button>
+  </form>
+  <div id="status" role="status"></div>
+  <div class="grid" id="grid"></div>
+</main>
+
+<dialog id="dlg"><div class="dlg-body" id="dlgBody"></div></dialog>
+
+<script src="script.js"></script>
+</body>
+</html>
