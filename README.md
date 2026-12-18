@@ -2,6 +2,8 @@
 
 Recipe search web app with API integration. Find dishes by name and see the photo, ingredients and cooking instructions.
 
+Demo-https://mls-77.github.io/recipe-app/
+
 ## Features
 - Search recipes by dish name
 - Surprise me button with a random recipe
