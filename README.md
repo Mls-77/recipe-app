@@ -4,6 +4,7 @@ Recipe search web app with API integration. Find dishes by name and see the phot
 
 Demo-https://mls-77.github.io/recipe-app/
 Presentetion-https://docs.google.com/presentation/d/1R0Q8GZQGT6JhO8mlpEMgc6Ni4SGrivla/edit?slide=id.p11#slide=id.p11
+figma-https://github.com/Mls-77/recipe-app
 
 ## Features
 - Search recipes by dish name
